@@ -5,7 +5,7 @@ export default function HomeButton() {
   const location = useLocation();
 
   // HashRouter paths are just the bit after "#", e.g. "/gk"
-  const hiddenOn = ["/", "/gk"];
+  const hiddenOn = ["/"];
   if (hiddenOn.includes(location.pathname)) return null;
 
   return (

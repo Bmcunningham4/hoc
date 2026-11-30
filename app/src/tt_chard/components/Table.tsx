@@ -9,7 +9,7 @@ export default function Table() {
 
   return (
     <div className="relative w-full flex justify-center">
-      <img src={blank} alt="Board" className="w-full h-auto max-w-none" />
+      <img src={blank} alt="Table" className="w-full h-auto max-w-none" />
       <div className="absolute inset-0" style={{ containerType: "size" }}>
         {/* 2022 */}
         <div

@@ -9,7 +9,7 @@ import tag from "../assets/tag.png";
 const NAME_SHADOW =
   "0 0 0.15cqw rgba(0,0,0,0.9), 0 0.1cqw 0.3cqw rgba(0,0,0,0.8)";
 
-interface BatProps {
+interface HelmetProps {
   year: string;
   first?:
     | "Ben Cunningham"
@@ -21,7 +21,7 @@ interface BatProps {
   third?: string;
 }
 
-export default function Bat({ year, first, second, third }: BatProps) {
+export default function Helmet({ year, first, second, third }: HelmetProps) {
   const getHelmet = () => {
     switch (first) {
       case "Ben Cunningham":
