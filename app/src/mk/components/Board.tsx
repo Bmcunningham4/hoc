@@ -104,7 +104,7 @@ export default function Board() {
             top: "40%",
           }}
         >
-          <Badge year="" character="blank" margin="" />
+          <Badge year="2026" character="coops" margin="46pts" />
         </div>
 
         {/* 2027 */}
