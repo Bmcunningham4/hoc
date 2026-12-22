@@ -5,6 +5,7 @@ import mkTrophy from "../assets/trophy-mk.png";
 import ttTrophy from "../assets/trophy-tt.png";
 import ttTrophyHendo from "../assets/trophy-tt-hendo.png";
 import gkTrophy from "../assets/trophy-gk.png";
+import chessTrophy from "../assets/trophy-chess.svg";
 
 export default function Cabinet() {
   return (
@@ -62,6 +63,19 @@ export default function Cabinet() {
         >
           <Trophy trophyImg={gkTrophy} />
         </Link>
+
+        {/* Chess Trophy */}
+        <Link
+          to="/chess"
+          className="absolute transition-all duration-300 transform hover:scale-110 cursor-pointer"
+          style={{
+            top: "37.2%",
+            left: "33%",
+            animation: "glow-coral 2.5s ease-in-out infinite alternate 1.2s",
+          }}
+        >
+          <Trophy trophyImg={chessTrophy} />
+        </Link>
       </div>
 
       <style>{`
@@ -76,6 +90,10 @@ export default function Cabinet() {
         @keyframes glow-purple {
           from { filter: drop-shadow(0 0 15px rgba(147,51,234,0.6)) drop-shadow(0 8px 25px rgba(147,51,234,0.4)); }
           to { filter: drop-shadow(0 0 25px rgba(147,51,234,1.0)) drop-shadow(0 8px 30px rgba(147,51,234,0.8)); }
+        }
+        @keyframes glow-coral {
+          from { filter: drop-shadow(0 0 15px rgba(255,127,94,0.6)) drop-shadow(0 8px 25px rgba(255,127,94,0.4)); }
+          to { filter: drop-shadow(0 0 25px rgba(255,127,94,1.0)) drop-shadow(0 8px 30px rgba(255,127,94,0.8)); }
         }
       `}</style>
     </div>
