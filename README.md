@@ -27,3 +27,7 @@ Then open http://localhost:5173/hoc/#/
 cd app
 npm run build
 ```
+
+## Credits
+
+Chess icons: [Font Awesome Free](https://fontawesome.com), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)

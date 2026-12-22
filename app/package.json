@@ -12,6 +12,7 @@
     "format": "prettier --write ."
   },
   "dependencies": {
+    "@fontsource/sora": "^5.3.1",
     "@types/react-router-dom": "^5.3.3",
     "circletype": "^2.3.0",
     "react": "^19.1.1",
