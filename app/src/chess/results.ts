@@ -10,5 +10,5 @@ export const FIRST_YEAR = 2026;
 
 // Add one line per year
 export const results: Result[] = [
-  { year: 2026, winner: "cunningham", score: "3.5–0" },
+  { year: 2026, winner: "cunningham", score: "3.5–0.5" },
 ];
